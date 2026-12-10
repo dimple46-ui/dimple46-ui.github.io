@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
   "fresh": true,
-  "relayUpdatedAt": "2026-12-10T06:28:52.848Z",
-  "sourceFetchedAt": "2026-12-10T06:28:52.853Z",
-  "sourceAgeSeconds": 0,
+  "relayUpdatedAt": "2026-12-10T06:30:52.502Z",
+  "sourceFetchedAt": "2026-12-10T06:30:51.987Z",
+  "sourceAgeSeconds": 1,
   "koreaDate": "20261210",
   "stocks": {
     "samsung": {
@@ -11,16 +11,16 @@
       "name": "Samsung Electronics",
       "marketStatus": "OPEN",
       "previousClose": 182400,
-      "price": 188200,
-      "change": 5800,
-      "changeRate": 3.18,
-      "signedChange": 5800,
-      "signedChangeRate": 3.18,
+      "price": 186900,
+      "change": 4500,
+      "changeRate": 2.47,
+      "signedChange": 4500,
+      "signedChangeRate": 2.47,
       "open": 190000,
       "high": 191700,
       "low": 184100,
-      "volume": 13465046,
-      "tradingValue": 2528511062100,
+      "volume": 24600593,
+      "tradingValue": 4609744796400,
       "nxtPrice": "188,300",
       "nxtChangeRate": "3.23",
       "lastTradedAt": "2026-12-10T15:20:00.000000+09:00"
@@ -30,16 +30,16 @@
       "name": "SK hynix",
       "marketStatus": "OPEN",
       "previousClose": 1229000,
-      "price": 1272000,
-      "change": 43000,
-      "changeRate": 3.5,
-      "signedChange": 43000,
-      "signedChangeRate": 3.5,
+      "price": 1268000,
+      "change": 39000,
+      "changeRate": 3.17,
+      "signedChange": 39000,
+      "signedChangeRate": 3.17,
       "open": 1298000,
       "high": 1312000,
       "low": 1250000,
-      "volume": 2331611,
-      "tradingValue": 2981737586500,
+      "volume": 3134454,
+      "tradingValue": 3999742510500,
       "nxtPrice": "1,272,000",
       "nxtChangeRate": "3.50",
       "lastTradedAt": "2026-12-10T15:20:00.000000+09:00"
@@ -48,36 +48,36 @@
   "indexes": {
     "kospi": {
       "code": "KOSPI",
-      "marketStatus": "OPEN",
-      "value": 536864,
-      "change": 10776,
-      "changeRate": 2.05,
+      "marketStatus": "CLOSE",
+      "value": 535101,
+      "change": 9013,
+      "changeRate": 1.71,
       "open": 542423,
       "high": 544597,
       "low": 529249,
-      "volume": 195208,
-      "tradingValue": 13543498,
+      "volume": 248704,
+      "tradingValue": 19817514,
       "rawScale": 100,
-      "normalizedValue": 5368.64,
-      "normalizedChange": 107.76,
+      "normalizedValue": 5351.01,
+      "normalizedChange": 90.13,
       "normalizedOpen": 5424.23,
       "normalizedHigh": 5445.97,
       "normalizedLow": 5292.49
     },
     "kospi200": {
       "code": "KPI200",
-      "marketStatus": "OPEN",
-      "value": 82699,
-      "change": 1826,
-      "changeRate": 2.26,
+      "marketStatus": "CLOSE",
+      "value": 82388,
+      "change": 1515,
+      "changeRate": 1.87,
       "open": 83712,
       "high": 84085,
       "low": 81423,
-      "volume": 89466,
-      "tradingValue": 11892847,
+      "volume": 136721,
+      "tradingValue": 17933697,
       "rawScale": 100,
-      "normalizedValue": 826.99,
-      "normalizedChange": 18.26,
+      "normalizedValue": 823.88,
+      "normalizedChange": 15.15,
       "normalizedOpen": 837.12,
       "normalizedHigh": 840.85,
       "normalizedLow": 814.23
@@ -85,7 +85,7 @@
   },
   "kospiInvestors": {
     "bizdate": "20261210",
-    "time": "152849",
+    "time": "153046",
     "summary": {
       "foreigner": -327892000000,
       "individual": -796143000000,
@@ -323,7 +323,7 @@
       "code": "A01612",
       "name": "F 202612",
       "marketStatus": "OPEN",
-      "fetchedAt": "2026-12-10T06:28:52.207Z",
+      "fetchedAt": "2026-12-10T06:30:52.142Z",
       "price": 827.25,
       "previousClose": 810.1,
       "change": 17.15,
@@ -341,48 +341,48 @@
       "disparityRate": 0.05,
       "lastTradingDate": "20261210",
       "remainingDays": 1,
-      "underlyingIndex": 826.99
+      "underlyingIndex": 823.88
     }
   },
   "futuresInvestors": {
     "kospi200": {
       "source": "KIS_OPEN_API",
       "market": "KOSPI200_FUTURES",
-      "fetchedAt": "2026-12-10T06:28:52.206Z",
+      "fetchedAt": "2026-12-10T06:30:51.923Z",
       "foreign": {
-        "sellVolume": 135473,
-        "buyVolume": 135350,
-        "netBuyQty": -123,
-        "sellAmount": 27891152,
-        "buyAmount": 27857500,
-        "netBuyAmount": -33652
+        "sellVolume": 136554,
+        "buyVolume": 136529,
+        "netBuyQty": -25,
+        "sellAmount": 28112649,
+        "buyAmount": 28099051,
+        "netBuyAmount": -13598
       },
       "individual": {
-        "sellVolume": 26363,
-        "buyVolume": 26373,
-        "netBuyQty": 10,
-        "sellAmount": 5437409,
-        "buyAmount": 5439244,
-        "netBuyAmount": 1836
+        "sellVolume": 26402,
+        "buyVolume": 26459,
+        "netBuyQty": 57,
+        "sellAmount": 5445399,
+        "buyAmount": 5456863,
+        "netBuyAmount": 11464
       },
       "institution": {
-        "sellVolume": 56917,
-        "buyVolume": 56978,
-        "netBuyQty": 61,
-        "sellAmount": 11707149,
-        "buyAmount": 11728470,
-        "netBuyAmount": 21320
+        "sellVolume": 57385,
+        "buyVolume": 57303,
+        "netBuyQty": -82,
+        "sellAmount": 11803021,
+        "buyAmount": 11795070,
+        "netBuyAmount": -7951
       },
       "detail": {
-        "securitiesNetBuyQty": -146,
-        "investmentTrustNetBuyQty": 131,
+        "securitiesNetBuyQty": -303,
+        "investmentTrustNetBuyQty": 130,
         "privateFundNetBuyQty": 0,
         "bankNetBuyQty": 16,
-        "insuranceNetBuyQty": -15,
+        "insuranceNetBuyQty": -12,
         "merchantBankNetBuyQty": 1,
-        "fundNetBuyQty": 74,
+        "fundNetBuyQty": 86,
         "otherOrganizationNetBuyQty": 0,
-        "otherCorporationNetBuyQty": 52
+        "otherCorporationNetBuyQty": 50
       },
       "marketStatus": "OPEN"
     }
@@ -427,12 +427,12 @@
     }
   },
   "dataMeta": {
-    "generatedAt": "2026-12-10T06:28:52.848Z",
+    "generatedAt": "2026-12-10T06:30:52.502Z",
     "session": {
       "source": "KIS_OPEN_API",
       "marketTime": "2026-12-09T15:00:00.000Z",
       "fetchedAt": "2026-12-10T00:00:52.627Z",
-      "sourceAgeSeconds": 23280,
+      "sourceAgeSeconds": 23400,
       "status": "TRADING_DAY",
       "openDay": "Y",
       "tradingDay": "Y",
@@ -442,25 +442,25 @@
       "samsung": {
         "source": "NAVER_NPAY",
         "marketTime": "2026-12-10T15:20:00.000000+09:00",
-        "fetchedAt": "2026-12-10T06:28:52.853Z",
-        "sourceAgeSeconds": 533,
+        "fetchedAt": "2026-12-10T06:30:51.987Z",
+        "sourceAgeSeconds": 653,
         "status": "STALE",
         "timeBasis": "SOURCE_TRADE_TIME",
         "maxAgeSeconds": 300,
-        "marketAgeSeconds": 533,
-        "fetchAgeSeconds": 0,
+        "marketAgeSeconds": 653,
+        "fetchAgeSeconds": 1,
         "hasValue": true
       },
       "skHynix": {
         "source": "NAVER_NPAY",
         "marketTime": "2026-12-10T15:20:00.000000+09:00",
-        "fetchedAt": "2026-12-10T06:28:52.853Z",
-        "sourceAgeSeconds": 533,
+        "fetchedAt": "2026-12-10T06:30:51.987Z",
+        "sourceAgeSeconds": 653,
         "status": "STALE",
         "timeBasis": "SOURCE_TRADE_TIME",
         "maxAgeSeconds": 300,
-        "marketAgeSeconds": 533,
-        "fetchAgeSeconds": 0,
+        "marketAgeSeconds": 653,
+        "fetchAgeSeconds": 1,
         "hasValue": true
       }
     },
@@ -468,85 +468,21 @@
       "kospi": {
         "source": "NAVER_NPAY",
         "marketTime": null,
-        "fetchedAt": "2026-12-10T06:28:52.853Z",
+        "fetchedAt": "2026-12-10T06:30:51.987Z",
         "sourceAgeSeconds": null,
-        "status": "RECENT_FETCH",
+        "status": "CLOSED",
         "timeBasis": "FETCH_TIME_NO_EXCHANGE_TIMESTAMP",
         "maxAgeSeconds": 300,
         "marketAgeSeconds": null,
-        "fetchAgeSeconds": 0,
+        "fetchAgeSeconds": 1,
         "hasValue": true
       },
       "kospi200": {
         "source": "NAVER_NPAY",
         "marketTime": null,
-        "fetchedAt": "2026-12-10T06:28:52.853Z",
+        "fetchedAt": "2026-12-10T06:30:51.987Z",
         "sourceAgeSeconds": null,
-        "status": "RECENT_FETCH",
-        "timeBasis": "FETCH_TIME_NO_EXCHANGE_TIMESTAMP",
-        "maxAgeSeconds": 300,
-        "marketAgeSeconds": null,
-        "fetchAgeSeconds": 0,
-        "hasValue": true
-      }
-    },
-    "kospiInvestors": {
-      "source": "NAVER_NPAY",
-      "marketTime": "2026-12-10T06:28:49.000Z",
-      "fetchedAt": "2026-12-10T06:28:52.853Z",
-      "sourceAgeSeconds": 4,
-      "status": "LIVE",
-      "timeBasis": "SOURCE_MARKET_TIME",
-      "maxAgeSeconds": 300,
-      "marketAgeSeconds": 4,
-      "fetchAgeSeconds": 0,
-      "hasValue": true
-    },
-    "program": {
-      "source": "NAVER_NPAY",
-      "marketTime": "2026-12-10T06:20:00.000Z",
-      "fetchedAt": "2026-12-10T06:28:52.853Z",
-      "sourceAgeSeconds": 533,
-      "status": "STALE",
-      "timeBasis": "SOURCE_MARKET_TIME",
-      "maxAgeSeconds": 300,
-      "marketAgeSeconds": 533,
-      "fetchAgeSeconds": 0,
-      "hasValue": true
-    },
-    "stockFlowEstimates": {
-      "samsung": {
-        "source": "KIS_OPEN_API",
-        "marketTime": "2026-12-10T05:30:00.000Z",
-        "fetchedAt": "2026-12-10T05:36:52.263Z",
-        "sourceAgeSeconds": 3533,
-        "status": "CURRENT_BUCKET",
-        "timeBasis": "SOURCE_SCHEDULED_BUCKET",
-        "maxAgeSeconds": null,
-        "marketAgeSeconds": 3533,
-        "fetchAgeSeconds": 3121,
-        "hasValue": true
-      },
-      "skHynix": {
-        "source": "KIS_OPEN_API",
-        "marketTime": "2026-12-10T05:30:00.000Z",
-        "fetchedAt": "2026-12-10T05:36:52.275Z",
-        "sourceAgeSeconds": 3533,
-        "status": "CURRENT_BUCKET",
-        "timeBasis": "SOURCE_SCHEDULED_BUCKET",
-        "maxAgeSeconds": null,
-        "marketAgeSeconds": 3533,
-        "fetchAgeSeconds": 3121,
-        "hasValue": true
-      }
-    },
-    "futures": {
-      "kospi200": {
-        "source": "KIS_OPEN_API",
-        "marketTime": null,
-        "fetchedAt": "2026-12-10T06:28:52.207Z",
-        "sourceAgeSeconds": null,
-        "status": "RECENT_FETCH",
+        "status": "CLOSED",
         "timeBasis": "FETCH_TIME_NO_EXCHANGE_TIMESTAMP",
         "maxAgeSeconds": 300,
         "marketAgeSeconds": null,
@@ -554,11 +490,75 @@
         "hasValue": true
       }
     },
+    "kospiInvestors": {
+      "source": "NAVER_NPAY",
+      "marketTime": "2026-12-10T06:30:46.000Z",
+      "fetchedAt": "2026-12-10T06:30:51.987Z",
+      "sourceAgeSeconds": 7,
+      "status": "CLOSED",
+      "timeBasis": "SOURCE_MARKET_TIME",
+      "maxAgeSeconds": 300,
+      "marketAgeSeconds": 7,
+      "fetchAgeSeconds": 1,
+      "hasValue": true
+    },
+    "program": {
+      "source": "NAVER_NPAY",
+      "marketTime": "2026-12-10T06:20:00.000Z",
+      "fetchedAt": "2026-12-10T06:30:51.987Z",
+      "sourceAgeSeconds": 653,
+      "status": "CLOSED",
+      "timeBasis": "SOURCE_MARKET_TIME",
+      "maxAgeSeconds": 300,
+      "marketAgeSeconds": 653,
+      "fetchAgeSeconds": 1,
+      "hasValue": true
+    },
+    "stockFlowEstimates": {
+      "samsung": {
+        "source": "KIS_OPEN_API",
+        "marketTime": "2026-12-10T05:30:00.000Z",
+        "fetchedAt": "2026-12-10T05:36:52.263Z",
+        "sourceAgeSeconds": 3653,
+        "status": "CURRENT_BUCKET",
+        "timeBasis": "SOURCE_SCHEDULED_BUCKET",
+        "maxAgeSeconds": null,
+        "marketAgeSeconds": 3653,
+        "fetchAgeSeconds": 3240,
+        "hasValue": true
+      },
+      "skHynix": {
+        "source": "KIS_OPEN_API",
+        "marketTime": "2026-12-10T05:30:00.000Z",
+        "fetchedAt": "2026-12-10T05:36:52.275Z",
+        "sourceAgeSeconds": 3653,
+        "status": "CURRENT_BUCKET",
+        "timeBasis": "SOURCE_SCHEDULED_BUCKET",
+        "maxAgeSeconds": null,
+        "marketAgeSeconds": 3653,
+        "fetchAgeSeconds": 3240,
+        "hasValue": true
+      }
+    },
+    "futures": {
+      "kospi200": {
+        "source": "KIS_OPEN_API",
+        "marketTime": null,
+        "fetchedAt": "2026-12-10T06:30:52.142Z",
+        "sourceAgeSeconds": null,
+        "status": "RECENT_FETCH",
+        "timeBasis": "FETCH_TIME_NO_EXCHANGE_TIMESTAMP",
+        "maxAgeSeconds": 300,
+        "marketAgeSeconds": null,
+        "fetchAgeSeconds": 0,
+        "hasValue": true
+      }
+    },
     "futuresInvestors": {
       "kospi200": {
         "source": "KIS_OPEN_API",
         "marketTime": null,
-        "fetchedAt": "2026-12-10T06:28:52.206Z",
+        "fetchedAt": "2026-12-10T06:30:51.923Z",
         "sourceAgeSeconds": null,
         "status": "RECENT_FETCH",
         "timeBasis": "FETCH_TIME_NO_EXCHANGE_TIMESTAMP",
@@ -572,8 +572,8 @@
       "samsung": {
         "source": "NAVER_NPAY",
         "marketTime": "2026-12-09T06:30:00.000Z",
-        "fetchedAt": "2026-12-10T06:28:52.853Z",
-        "sourceAgeSeconds": 86333,
+        "fetchedAt": "2026-12-10T06:30:51.987Z",
+        "sourceAgeSeconds": 86453,
         "status": "DAILY_CONFIRMED",
         "timeBasis": "DAILY_CONFIRMED_CLOSE",
         "maxAgeSeconds": null
@@ -581,8 +581,8 @@
       "skHynix": {
         "source": "NAVER_NPAY",
         "marketTime": "2026-12-09T06:30:00.000Z",
-        "fetchedAt": "2026-12-10T06:28:52.853Z",
-        "sourceAgeSeconds": 86333,
+        "fetchedAt": "2026-12-10T06:30:51.987Z",
+        "sourceAgeSeconds": 86453,
         "status": "DAILY_CONFIRMED",
         "timeBasis": "DAILY_CONFIRMED_CLOSE",
         "maxAgeSeconds": null
@@ -591,7 +591,7 @@
   },
   "qualityVersion": "2026-10-01.1",
   "dataQuality": {
-    "evaluatedAt": "2026-12-10T06:28:52.848Z",
+    "evaluatedAt": "2026-12-10T06:30:52.502Z",
     "issues": [
       {
         "path": "stocks.samsung",
@@ -599,10 +599,6 @@
       },
       {
         "path": "stocks.skHynix",
-        "status": "STALE"
-      },
-      {
-        "path": "program",
         "status": "STALE"
       }
     ],
